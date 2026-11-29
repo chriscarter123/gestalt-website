@@ -10,6 +10,7 @@
 import "./style.css";
 import "./glass.css";
 import "./signup.css";
+import "./walks.css";
 import "./signup.js";
 
 import Lenis from "lenis";
@@ -96,6 +97,11 @@ function setupSmoothScroll() {
       if (!target) return;
       e.preventDefault();
       lenis.scrollTo(target, { offset: -80 });
+      // preventDefault also cancels the browser's own focus move and hash
+      // update; restore both so keyboard and screen reader users land there
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+      history.pushState(null, "", id);
     });
   });
 }
@@ -213,6 +219,7 @@ function setupHeroPhone() {
   if (!hero || screens.length < 2 || REDUCED || TOUCH) return;
 
   const N = screens.length;
+  const fits = hero.offsetHeight <= window.innerHeight + 1;
 
   function render(p) {
     // pos slides across the deck; each screen fades over its neighbours
@@ -230,8 +237,10 @@ function setupHeroPhone() {
   ScrollTrigger.create({
     trigger: hero,
     start: "top top",
-    end: () => "+=" + window.innerHeight * 2.2,
-    pin: true,
+    // Pinning a hero taller than the window would hide its lower controls;
+    // there the screens scrub as the hero scrolls past instead
+    end: fits ? () => "+=" + window.innerHeight * 2.2 : "bottom top",
+    pin: fits,
     scrub: 1,
     invalidateOnRefresh: true,
     onUpdate: (self) => render(self.progress),
@@ -267,59 +276,6 @@ function setupImpact() {
     start: "top top",
     end: () => "+=" + window.innerHeight * 1.7,
     pin,
-    scrub: 1,
-    invalidateOnRefresh: true,
-    onUpdate: (self) => render(self.progress),
-  });
-}
-
-/* ═══ 5 · Audiences — one-card-at-a-time gallery inside the showcase ═════
-   Lives in the showcase's right column now: the argument holds still on
-   the left while the four audiences cycle through beside it. */
-
-function setupWorkflowGallery() {
-  const track = document.querySelector("#workflow-track");
-  if (!track || REDUCED || TOUCH) return;
-
-  const slides = [...track.querySelectorAll(".workflow-card")];
-  const N = slides.length;
-  if (N < 2) return;
-
-  function render(p) {
-    const pos = p * (N - 1);
-
-    slides.forEach((el, i) => {
-      const d = pos - i;
-      const ad = Math.abs(d);
-      const opacity = Math.max(0, 1 - ad / 0.6);
-
-      el.style.opacity = String(opacity);
-      // Shorter slide than the old full-width section — the column is narrow
-      el.style.transform = `translate(${-d * 48}px, -50%) scale(${1 - Math.min(ad, 1) * 0.06})`;
-      // Same rule as the impact words: the centred card must not carry a
-      // zero-blur filter layer, or its text renders soft
-      el.style.filter = ad < 0.02 ? "none" : `blur(${Math.min(ad * 10, 14)}px)`;
-      el.style.zIndex = String(100 - Math.round(ad * 10));
-
-      // Off-screen cards must leave the tab order, or keyboard focus lands
-      // on an invisible blurred card and the page appears to jump nowhere
-      const hidden = opacity < 0.6;
-      el.style.pointerEvents = hidden ? "none" : "auto";
-      if (hidden) {
-        el.setAttribute("aria-hidden", "true");
-      } else {
-        el.removeAttribute("aria-hidden");
-      }
-    });
-  }
-
-  render(0);
-
-  ScrollTrigger.create({
-    trigger: "#showcase",
-    start: "top top",
-    end: () => "+=" + Math.max(1, N - 1) * window.innerHeight * 0.72,
-    pin: ".showcase__pin",
     scrub: 1,
     invalidateOnRefresh: true,
     onUpdate: (self) => render(self.progress),
@@ -418,9 +374,7 @@ function setupAudioDemo() {
 function setupParallax() {
   if (REDUCED || TOUCH) return;
 
-  // The showcase head sits inside a pin now; parallaxing it would fight
-  // the pinned transform and drift the heading out of place
-  gsap.utils.toArray(".section-head:not(.showcase .section-head)").forEach((head) => {
+  gsap.utils.toArray(".section-head").forEach((head) => {
     gsap.to(head, {
       y: -28,
       ease: "none",
@@ -444,7 +398,6 @@ function init() {
   setupHeroPhone();
   setupImpact();
   setupAudioDemo();
-  setupWorkflowGallery();
   setupParallax();
 
   // Pins change document height; later triggers need recalculating
