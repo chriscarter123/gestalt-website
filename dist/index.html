@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gestalt · Public art, out loud</title>
-    <meta
-      name="description"
-      content="Gestalt gives Philadelphia's murals and public art a spoken description anyone can play. For blind and low vision neighbors, for visitors who don't read English, and for anyone who wants to take the work in. A public project by designer Chris Carter."
-    />
+    <title>Gestalt | Free Street Art Walks in Philadelphia</title>
+    <meta name="description" content="Free self guided walks through Philadelphia's street art. Every mural described aloud, with the artist and the story behind it." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gestalt" />
+    <meta property="og:url" content="https://gestalt.gallery/" />
+    <meta property="og:title" content="Gestalt | Free Street Art Walks in Philadelphia" />
+    <meta property="og:description" content="Free self guided walks through Philadelphia's street art. Every mural described aloud, with the artist and the story behind it." />
+    <meta property="og:image" content="https://gestalt.gallery/img/mural.jpg" />
+    <meta property="og:image:alt" content="Persistence, a mural by Jason Andrew Turner: against a towering bright blue wall, a figure with dark curled hair wears a red dress patterned with white polka dots." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gestalt | Free Street Art Walks in Philadelphia" />
+    <meta name="twitter:description" content="Free self guided walks through Philadelphia's street art. Every mural described aloud, with the artist and the story behind it." />
+    <meta name="twitter:image" content="https://gestalt.gallery/img/mural.jpg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,41 +23,10 @@
       href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Outfit:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap"
       rel="stylesheet"
     />
-
-    <style>
-      /* Hero subhead + three-up actions, added with the
-         "Art belongs to everyone" headline. Kept here so the change is
-         self-contained if the main stylesheet isn't edited. */
-      /* Comp 6a lead paragraph: Outfit 500 19px/1.6 charcoal, 640px measure,
-         18px to the secondary paragraph beneath */
-      .hero__deck {
-        font-family: "Outfit", system-ui, sans-serif;
-        font-weight: 500;
-        font-size: 1.1875rem;
-        line-height: 1.6;
-        color: #111827;
-        max-width: 640px;
-        margin: 0 0 18px;
-      }
-      /* In-copy link to the institutions page: keeps the deck's weight,
-         green with a hairline underline so it reads as a link, not a slogan */
-      .hero__deck-link {
-        color: var(--accent);
-        text-decoration: underline;
-        text-decoration-thickness: 1px;
-        text-underline-offset: 3px;
-        transition: color var(--dur-fast) var(--ease-spring);
-      }
-      .hero__deck-link:hover {
-        color: #0a6b36;
-      }
-      .hero__actions {
-        flex-wrap: wrap;
-      }
-    </style>
-    <script type="module" crossorigin src="./assets/main-B-LxsPDo.js"></script>
+    <script type="module" crossorigin src="./assets/main-Cp_0pyDR.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/signup-CP2hln2D.js">
     <link rel="modulepreload" crossorigin href="./assets/ScrollTrigger-BFFJ-wYM.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-ZKlA80ry.css">
     <link rel="stylesheet" crossorigin href="./assets/signup-Db2WhJQk.css">
   </head>
 
@@ -101,18 +78,10 @@
         <span class="nav__word">Gestalt</span>
       </a>
       <nav class="nav__links" aria-label="Primary">
-        <a class="nav__pagelink" href="./index.html" aria-current="page">Home</a>
-        <a href="#listen">Listen Now</a>
-        <a href="#showcase">About</a>
-        <a class="nav__pagelink" href="./for-institutions.html">For Institutions</a>
-        <a class="glass-btn glass-btn--primary nav__cta" href="https://mural.gestalt.gallery/nearby" target="_blank" rel="noopener">
-          Launch Lite
-          <span class="btn-icon" aria-hidden="true">
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 8h10M9 4l4 4-4 4" />
-            </svg>
-          </span>
-        </a>
+        <a class="nav__pagelink nav__item" href="https://mural.gestalt.gallery/nearby" target="_blank" rel="noopener">Walks</a>
+        <a class="nav__pagelink nav__item" href="#listen">Listen</a>
+        <a class="nav__pagelink nav__item" href="#showcase">About</a>
+        <a class="nav__pagelink nav__item" href="./for-institutions.html">For Institutions</a>
       </nav>
     </header>
 
@@ -120,32 +89,36 @@
       <!-- 1 · Hero -->
       <section id="home" class="hero" aria-labelledby="hero-title">
         <div class="hero__inner">
-          <h1 id="hero-title" class="hero__title reveal">
-            <span class="hero__title-utility">A public <strong>utility</strong></span>
-            <span class="hero__title-beauty">for the <em>beauty</em> around us.</span>
-          </h1>
+          <p class="label reveal">Street Art Walks</p>
+          <h1 id="hero-title" class="hero__title reveal">Free Street Art Walks in Philadelphia.</h1>
           <p class="hero__deck reveal">
-            Art belongs to everyone. We're making it accessible. Gestalt is an
-            <a class="hero__deck-link" href="./for-institutions.html">Accessibility Platform</a>
-            that takes an innovative approach to extending culture and fine art
-            to all.
+            Every mural described aloud, with the artist and the story behind
+            it. In two languages, for everyone.
           </p>
-          <p class="hero__lede reveal">
-            Explore your city. Gestalt will let you know when you're near
-            participating artwork, so you can hear a visually rich description.
-          </p>
+          <div class="city reveal">
+            <label class="label" for="city">City</label>
+            <div class="city__control">
+              <select id="city" class="city__select">
+                <option value="philadelphia" selected>Philadelphia</option>
+                <option value="baltimore" disabled>Baltimore (coming soon)</option>
+              </select>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6l5 5 5-5" />
+              </svg>
+            </div>
+          </div>
           <div class="hero__actions reveal">
-            <a class="glass-btn glass-btn--primary" href="#listen">
-              Play a description
+            <a class="glass-btn glass-btn--primary" href="https://mural.gestalt.gallery/" target="_blank" rel="noopener">
+              Start a walk
               <span class="btn-icon" aria-hidden="true">
                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M3 8h10M9 4l4 4-4 4" />
                 </svg>
               </span>
             </a>
-            <a class="glass-btn" href="https://mural.gestalt.gallery/" target="_blank" rel="noopener">View the Gestalt Lite web app</a>
-            <a class="glass-btn" href="#showcase">Who it's for</a>
+            <a class="glass-btn" href="#listen">Hear a sample</a>
           </div>
+          <p class="hero__fragment reveal">No ticket. No download. No schedule.</p>
         </div>
 
         <!-- Decorative scroll-driven phone; these screens are presented with
@@ -166,102 +139,142 @@
         </div>
       </section>
 
-      <!-- 2 · Premise (pinned word reveal) -->
-      <section id="impact" class="impact" aria-labelledby="impact-head">
-        <div class="impact__pin">
-          <h2 id="impact-head" class="impact__head">
-            <span class="word">Access</span>
-            <span class="word">is</span>
-            <span class="word">not</span>
-            <span class="word">generosity.</span>
-            <span class="word word--accent">It</span>
-            <span class="word word--accent">is</span>
-            <span class="word word--accent">the</span>
-            <span class="word word--accent">removal</span>
-            <span class="word word--accent">of</span>
-            <span class="word word--accent">a</span>
-            <span class="word word--accent">barrier</span>
-            <span class="word word--accent">that</span>
-            <span class="word word--accent">should</span>
-            <span class="word word--accent">not</span>
-            <span class="word word--accent">have</span>
-            <span class="word word--accent">existed.</span>
-          </h2>
+      <!-- 2 · Walk cards -->
+      <section id="walks" class="walks" aria-labelledby="walks-head">
+        <!-- #demo: kept for links from the other pages -->
+        <div id="demo" class="section-head">
+          <h2 id="walks-head" class="reveal">Two walks to start.</h2>
+          <p class="walks__intro reveal">More neighborhoods and more cities on the way.</p>
+        </div>
+        <div class="walks__grid">
+          <article class="glass walk-card reveal" aria-labelledby="walk-1">
+            <div class="walk-card__cover">
+              <picture>
+                <source type="image/webp" srcset="./img/walk-center-city.webp 672w, ./img/walk-center-city@2x.webp 1344w" sizes="(max-width: 768px) 100vw, 640px" />
+                <img src="./img/walk-center-city.jpg" srcset="./img/walk-center-city.jpg 672w, ./img/walk-center-city@2x.jpg 1344w" sizes="(max-width: 768px) 100vw, 640px" width="672" height="376" loading="lazy" decoding="async" alt="A Center City block with a large mural of an abstract skyline, people pausing on the sidewalk to look up" />
+              </picture>
+            </div>
+            <div class="walk-card__body">
+              <h3 id="walk-1" class="walk-card__title">Center City</h3>
+              <p class="walk-card__line">Midtown Village to South Street</p>
+              <dl class="walk-card__facts">
+                <div><dt>Stops</dt><dd>10</dd></div>
+                <div><dt>Minutes</dt><dd>65</dd></div>
+                <div><dt>Distance</dt><dd>1.3 mi</dd></div>
+                <div><dt>Start point</dt><dd>13th and Ludlow Sts, at Finding Home</dd></div>
+              </dl>
+              <a class="glass-btn glass-btn--primary" href="https://mural.gestalt.gallery/walks/phl-center-city" target="_blank" rel="noopener" aria-describedby="walk-1">
+                Start this walk
+                <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+              </a>
+            </div>
+          </article>
+          <article class="glass walk-card reveal" aria-labelledby="walk-2">
+            <div class="walk-card__cover">
+              <picture>
+                <source type="image/webp" srcset="./img/walk-south-philly.webp 672w, ./img/walk-south-philly@2x.webp 1344w" sizes="(max-width: 768px) 100vw, 640px" />
+                <img src="./img/walk-south-philly.jpg" srcset="./img/walk-south-philly.jpg 672w, ./img/walk-south-philly@2x.jpg 1344w" sizes="(max-width: 768px) 100vw, 640px" width="672" height="376" loading="lazy" decoding="async" alt="A South Philly rowhome street with a floral mural on an end wall, a family walking past" />
+              </picture>
+            </div>
+            <div class="walk-card__body">
+              <h3 id="walk-2" class="walk-card__title">South Philly</h3>
+              <p class="walk-card__line">Bella Vista and the Italian Market</p>
+              <dl class="walk-card__facts">
+                <div><dt>Stops</dt><dd>9</dd></div>
+                <div><dt>Minutes</dt><dd>50</dd></div>
+                <div><dt>Distance</dt><dd>0.8 mi</dd></div>
+                <div><dt>Start point</dt><dd>7th and Fitzwater Sts, at Eddie Lang</dd></div>
+              </dl>
+              <a class="glass-btn glass-btn--primary" href="https://mural.gestalt.gallery/walks/phl-south-philly" target="_blank" rel="noopener" aria-describedby="walk-2">
+                Start this walk
+                <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
-      <!-- 3 · Showcase: what art does to a person -->
-      <section id="showcase" class="showcase" aria-labelledby="showcase-head">
-        <div class="showcase__pin">
-          <div class="showcase__grid">
-            <div class="showcase__copy reveal">
-              <div class="section-head">
-                <h2 id="showcase-head">We, as a society, have work to do.</h2>
-              </div>
-              <p>
-                The modern world fails so many. With all of the convenience,
-                access, and opportunity, there has been little progress in
-                digital accessibility.
-              </p>
-              <p>
-                Even less in exploring how technological advances could work in
-                concert with the analog world, as it stands.
-              </p>
-            </div>
-
-            <div class="showcase__audiences">
-              <p class="label">Gestalt is for</p>
-              <div class="workflow__track" id="workflow-track">
-                <article class="glass workflow-card">
-                  <p class="workflow-card__index">01</p>
-                  <h3 class="feature__title">Blind and low vision Philadelphians</h3>
-                  <p>
-                    The city's public art on your own terms, described the moment
-                    you stand in front of it. No help required, no one to ask.
-                  </p>
-                </article>
-                <article class="glass workflow-card">
-                  <p class="workflow-card__index">02</p>
-                  <h3 class="feature__title">Neighbors who don't read English</h3>
-                  <p>
-                    The same wall, explained in a language you actually read, so
-                    the city's walls speak to the whole city, not part of it.
-                  </p>
-                </article>
-                <article class="glass workflow-card">
-                  <p class="workflow-card__index">03</p>
-                  <h3 class="feature__title">The city and its institutions</h3>
-                  <p>
-                    A live, honest picture of what's described and what isn't. The
-                    ADA accountability a public collection owes, ready the morning
-                    of the meeting.
-                  </p>
-                </article>
-                <article class="glass workflow-card">
-                  <p class="workflow-card__index">04</p>
-                  <h3 class="feature__title">Artists and public art organizations</h3>
-                  <p>
-                    Every description carries the artist's name and points people
-                    back to the work. The wall stays the artist's; Gestalt makes
-                    sure more of the city arrives at it.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </div>
+      <!-- 2b · Marketing film -->
+      <section id="film" class="film" aria-labelledby="film-head">
+        <div class="section-head">
+          <h2 id="film-head" class="reveal">Take a stroll.</h2>
+          <p class="walks__intro reveal">One minute on how a walk works. Captions are built in.</p>
         </div>
+        <figure class="film__frame reveal">
+          <video
+            controls
+            playsinline
+            preload="none"
+            width="1280"
+            height="720"
+            poster="./video/gestalt-walks-poster.webp"
+            aria-labelledby="film-head"
+          >
+            <source src="./video/gestalt-walks.mp4" type="video/mp4" />
+          </video>
+        </figure>
       </section>
 
-      <!-- 4 · Listen: the live Persistence demo -->
+      <!-- 3 · How it works -->
+      <section id="how" class="how" aria-labelledby="how-head">
+        <div class="section-head">
+          <h2 id="how-head" class="reveal">How it works</h2>
+          <p class="walks__intro reveal">All you need is a phone and a little time. The city is the gallery.</p>
+        </div>
+        <ol class="steps" role="list">
+          <li class="steps__item reveal">
+            <div class="steps__art steps__shot">
+              <picture>
+                <source type="image/webp" srcset="./img/app/app-walks.webp 400w, ./img/app/app-walks@2x.webp 800w" sizes="(max-width: 560px) 60vw, (max-width: 768px) 160px, 260px" />
+                <img src="./img/app/app-walks.jpg" srcset="./img/app/app-walks.jpg 400w, ./img/app/app-walks@2x.jpg 800w" sizes="(max-width: 560px) 60vw, (max-width: 768px) 160px, 260px" width="400" height="444" loading="lazy" decoding="async" alt="The Gestalt app's Walks screen, listing the Center City and South Philly walks with stops, time and distance" />
+              </picture>
+            </div>
+            <h3 class="steps__title">Pick a walk.</h3>
+            <p>Choose the neighborhood you want to explore. Every walk is free and self guided, so there is nothing to book and no start time to make.</p>
+          </li>
+          <li class="steps__item reveal">
+            <div class="steps__art steps__shot">
+              <picture>
+                <source type="image/webp" srcset="./img/app/app-first-stop.webp 400w, ./img/app/app-first-stop@2x.webp 800w" sizes="(max-width: 560px) 60vw, (max-width: 768px) 160px, 260px" />
+                <img src="./img/app/app-first-stop.jpg" srcset="./img/app/app-first-stop.jpg 400w, ./img/app/app-first-stop@2x.jpg 800w" sizes="(max-width: 560px) 60vw, (max-width: 768px) 160px, 260px" width="400" height="444" loading="lazy" decoding="async" alt="The Gestalt app's Center City walk screen, with a map of the 10 stops from Midtown Village to South Street and the start point at 13th and Ludlow Sts" />
+              </picture>
+            </div><rect x="165" y="50" width="140" height="8" fill="#111827"/><rect x="309" y="104" width="100" height="132" fill="#f1e7d0"/><rect x="306" y="100" width="106" height="7" fill="#111827"/><rect x="327" y="124" width="24" height="28" fill="#244c86"/><rect x="367" y="124" width="24" height="28" fill="#244c86"/><rect x="327" y="170" width="24" height="28" fill="#244c86"/><rect x="367" y="170" width="24" height="28" fill="#244c86"/><rect x="367" y="194" width="24" height="42" fill="#111827"/><rect y="236" width="400" height="64" fill="#111827" opacity=".1"/><path d="M28 272H222" stroke="#0c7a3e" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15"/><g transform="translate(84 262) scale(0.72 0.72)" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cy="-86" r="11" fill="#111827" stroke="none"/><path d="M0-66V-36" stroke="#c9992f" stroke-width="22"/><path d="M-2-30L-13 0M2-30L15 0" stroke="#111827" stroke-width="8"/><path d="M5-62L20-40" stroke="#c9992f" stroke-width="7"/></g><g transform="translate(235 276) scale(1.25)"><path d="M0 0C-5-11-20-20-20-36a20 20 0 1 1 40 0C20-20 5-11 0 0Z" fill="#0c7a3e"/><circle cy="-36" r="7" fill="#ffffff"/></g>
+            </svg>
+            <h3 class="steps__title">Go to the first stop.</h3>
+            <p>Find your starting point on the map and head over. Move at your own pace, take a break when you need one, and leave whenever you like.</p>
+          </li>
+          <li class="steps__item reveal">
+            <div class="steps__art steps__shot">
+              <picture>
+                <source type="image/webp" srcset="./img/app/app-listening.webp 400w, ./img/app/app-listening@2x.webp 800w" sizes="(max-width: 560px) 60vw, (max-width: 768px) 160px, 260px" />
+                <img src="./img/app/app-listening.jpg" srcset="./img/app/app-listening.jpg 400w, ./img/app/app-listening@2x.jpg 800w" sizes="(max-width: 560px) 60vw, (max-width: 768px) 160px, 260px" width="400" height="444" loading="lazy" decoding="async" alt="The Gestalt app's listening screen at stop 1 of 10, playing the audio for Finding Home by Kathryn Pannepacker and Josh Sarantitis" />
+              </picture>
+            </div><rect y="222" width="400" height="78" fill="#f4f5f6"/><path d="M0 222H400" stroke="#111827" stroke-opacity=".16" stroke-width="2"/><path d="M118 206V276M138 206V276" stroke="#111827" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M112 152L96 204" stroke="#f1e7d0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M144 152L174 206" stroke="#f1e7d0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="103.0" y="132" width="50" height="88" rx="21" fill="#f1e7d0"/><circle cx="128" cy="110" r="18" fill="#111827"/><path d="M186 242V279M198 242V279" stroke="#111827" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M184 222L174 206" stroke="#c9992f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M200 222L212 206" stroke="#c9992f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="176.0" y="208" width="32" height="46" rx="13" fill="#c9992f"/><circle cx="192" cy="192" r="14" fill="#111827"/><path d="M246 202V276M266 202V276" stroke="#111827" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M240 148L212 206" stroke="#b04a2f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M274 150L300 168L308 140" stroke="#b04a2f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="229.0" y="126" width="54" height="90" rx="23" fill="#b04a2f"/><circle cx="256" cy="102" r="19" fill="#111827"/><rect x="299" y="106" width="21" height="36" rx="4" fill="#111827"/><rect x="302.500" y="111" width="14" height="25" fill="#ffffff"/><path d="M300 97Q309 88 318 97" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M292 87Q309 73 326 87" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M284 77Q309 58 334 77" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M337 232V279M351 232V279" stroke="#111827" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M333 206L320 226" stroke="#244c86" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M355 206L364 228" stroke="#244c86" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="326.0" y="190" width="36" height="56" rx="15" fill="#244c86"/><circle cx="344" cy="171" r="15" fill="#111827"/>
+            </svg>
+            <h3 class="steps__title">Listen as you arrive.</h3>
+            <p>You'll hear what is on the wall, who made it, and why it is here. Play it out loud for the whole family, choose one of two languages, and enjoy a day out that costs nothing.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 4 · Sample stop: the live Persistence demo -->
       <section id="listen" class="listen" aria-labelledby="listen-head">
         <div class="section-head">
-          <h2 id="listen-head" class="reveal">What a visitor hears.</h2>
+          <h2 id="listen-head" class="reveal">See it. Then understand it.</h2>
           <p class="listen__intro reveal">
-            <em>Persistence</em>, a mural by Jason Andrew Turner: a towering blue
-            wall, a figure in a red dress scattered with white dots. A generic
-            caption would stop at blue wall. Press play and hear what a describer
-            wrote for the person standing in front of it. No front desk, no
-            borrowed device.
+            Every stop is described by Gestalt's own model, built for art. It
+            tells you what is on the wall, then who made it, when, and what was
+            happening in the neighborhood at the time. Where the artist has
+            spoken about the work, you hear that too. You leave knowing the
+            piece and the place it came from.
           </p>
         </div>
         <div class="listen__grid">
@@ -317,6 +330,11 @@
               <span class="listen__badge" data-audio-badge>▶ Audio description</span>
               <span class="listen__time" data-audio-time>0:00 / 0:00</span>
             </div>
+            <ul class="layers" role="list">
+              <li class="label">Description</li>
+              <li class="label">Artist</li>
+              <li class="label">Context</li>
+            </ul>
             <p class="listen__provenance">
               Context by Gestalt, reviewed by a human describer
             </p>
@@ -324,74 +342,84 @@
         </div>
       </section>
 
-      <!-- 7 · Demo: the Philadelphia mural tour — full-bleed painted color field -->
-      <section id="demo" class="mural" aria-labelledby="demo-head">
-        <!-- Decorative painted field: abstract mural-palette blocks, no meaning -->
-        <div class="mural__field" aria-hidden="true">
-          <span class="mural__block mural__block--green"></span>
-          <span class="mural__block mural__block--gold"></span>
-          <span class="mural__block mural__block--terra"></span>
-          <span class="mural__block mural__block--cobalt"></span>
-          <span class="mural__block mural__block--lime"></span>
-          <span class="mural__block mural__block--cream"></span>
-          <span class="mural__block mural__block--ochre"></span>
-          <span class="mural__block mural__block--dusk"></span>
-          <span class="mural__seam mural__seam--1"></span>
-          <span class="mural__seam mural__seam--2"></span>
-        </div>
-
-        <!-- Copy sits on a solid painted band so text keeps its contrast floor -->
-        <div class="mural__panel reveal">
-          <p class="mural__eyebrow">Gestalt Nearby</p>
-          <h2 id="demo-head" class="mural__title">Take the Philadelphia mural tour.</h2>
-          <p class="mural__lede">
-            Stand in front of any wall in the city and hear what it holds. Gestalt
-            Nearby finds the murals around you and describes each one out loud,
-            right where you're standing — the whole city, one wall at a time.
-          </p>
-
-          <p class="mural__free">
-            <span class="mural__free-word">Free</span>
-            <span class="mural__free-note">Always, for everyone on the street. No account, nothing to install.</span>
-          </p>
-
-          <div class="mural__actions">
-            <a class="glass-btn glass-btn--primary mural__cta" href="https://mural.gestalt.gallery/nearby" target="_blank" rel="noopener">
-              Start the mural tour
-              <span class="btn-icon" aria-hidden="true">
-                <!-- Diagonal arrow: the live site's convention for leaving the page -->
-                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 12L12 4M12 4H6M12 4v6" />
-                </svg>
-              </span>
-            </a>
+      <!-- 5 · Made for everyone (#showcase: kept for links from the other pages) -->
+      <section id="showcase" class="duo" aria-labelledby="everyone-head">
+        <div class="duo__grid">
+          <div class="duo__copy">
+            <h2 id="everyone-head" class="reveal">Made so everyone can take the walk.</h2>
+            <p class="duo__intro reveal">Every stop is described aloud, so it works whether or not you can see the wall.</p>
+            <h3 class="feature__title reveal">Vision</h3>
+            <p class="duo__text reveal">If you are blind or have low vision, the city's public art is yours on your own terms, described as you stand in front of it. No help required, no one to ask.</p>
+            <h3 class="feature__title reveal">Language</h3>
+            <p class="duo__text reveal">Hear each stop in either of two languages. The same wall, the same artist, the same story, so the city's walls speak to more of the city.</p>
           </div>
-
-          <p class="mural__fine">
-            Free to use, no account needed. Bring headphones and good walking shoes.
-          </p>
+          <picture class="duo__art reveal">
+            <source type="image/webp" srcset="./img/accessibility.webp" />
+            <img src="./img/accessibility.jpg" width="1024" height="688" loading="lazy" decoding="async" alt="A blind man with a white cane and earbuds smiles as he listens beside a colorful mural, a friend at his side" />
+          </picture>
         </div>
       </section>
 
-      <!-- 8 · Institutions: compact preview of the ADA compliance platform -->
+      <!-- 5b · Fun and free for groups -->
+      <section id="together" class="duo duo--flip" aria-labelledby="together-head">
+        <div class="duo__grid">
+          <div class="duo__copy">
+            <h2 id="together-head" class="reveal">Something fun and free to do together.</h2>
+            <p class="duo__intro reveal">Philadelphia is one of the world's best cities for art and culture, and some of its best work is right out on the street.</p>
+            <h3 class="feature__title reveal">Bring your people</h3>
+            <p class="duo__text reveal">Friends, family, classmates, visitors from out of town. Walk together, stop where you like, and talk about what you find.</p>
+            <h3 class="feature__title reveal">Free for the whole group</h3>
+            <p class="duo__text reveal">No tickets to split and no minimum to meet. Make an afternoon of it, or take in one wall on the way to dinner.</p>
+          </div>
+          <picture class="duo__art reveal">
+            <source type="image/webp" srcset="./img/group.webp" />
+            <img src="./img/group.jpg" width="1024" height="688" loading="lazy" decoding="async" alt="A group of friends laughing and sharing earbuds as they walk past a mural on a Philadelphia brick sidewalk" />
+          </picture>
+        </div>
+      </section>
+
+      <!-- 6 · Statement (pinned word reveal) -->
+      <section id="impact" class="impact" aria-labelledby="impact-head">
+        <div class="impact__pin">
+          <h2 id="impact-head" class="impact__head">
+            <span class="word">Access</span>
+            <span class="word">is</span>
+            <span class="word">not</span>
+            <span class="word">generosity.</span>
+            <span class="word word--accent">It</span>
+            <span class="word word--accent">is</span>
+            <span class="word word--accent">the</span>
+            <span class="word word--accent">removal</span>
+            <span class="word word--accent">of</span>
+            <span class="word word--accent">a</span>
+            <span class="word word--accent">barrier</span>
+            <span class="word word--accent">that</span>
+            <span class="word word--accent">should</span>
+            <span class="word word--accent">not</span>
+            <span class="word word--accent">have</span>
+            <span class="word word--accent">existed.</span>
+          </h2>
+        </div>
+      </section>
+
+      <!-- 7 · For institutions -->
       <section id="institutions" class="inst" aria-labelledby="inst-head">
         <div class="inst__grid">
           <div class="inst__copy reveal">
-            <p class="label">For institutions</p>
-            <h2 id="inst-head">The same work, on the <em>record</em>.</h2>
+            <h2 id="inst-head">See how your public art is being used.</h2>
             <p class="inst__lede">
-              Museums face the same backlog, at collection scale. Gestalt helps
-              them generate, review, and deliver accessible experiences in days
-              rather than years, and keeps a live view of how far along they are.
+              Tour analytics and an ADA scorecard in one dashboard. Descriptions
+              that carry artistic and cultural context, held to one standard
+              across your whole collection.
             </p>
 
             <dl class="inst__stats">
               <div>
-                <dt>2&ndash;3%</dt>
+                <dt>2 to 3%</dt>
                 <dd>of museum collections have audio descriptions</dd>
               </div>
               <div>
-                <dt>$50&ndash;150</dt>
+                <dt>$50 to 150</dt>
                 <dd>cost per description when written by hand</dd>
               </div>
             </dl>
@@ -423,13 +451,11 @@
           </figure>
         </div>
       </section>
-    </main>
 
-    <footer class="footer" role="contentinfo">
-      <div class="footer__inner">
-        <p class="footer__big">Every artwork has a voice.</p>
-        <form class="signup" data-signup="visitor" novalidate>
-          <label class="signup__label" for="signup-email">Get new murals as they go live.</label>
+      <!-- 8 · Signup -->
+      <section id="join" class="join" aria-labelledby="join-head">
+        <form class="signup signup--light" data-signup="visitor" novalidate>
+          <h2 id="join-head" class="join__head"><label for="signup-email">Get new walks as they launch.</label></h2>
           <div class="signup__row">
             <input class="signup__input" id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
             <button class="glass-btn glass-btn--primary signup__button" type="submit">Sign up</button>
@@ -440,12 +466,18 @@
           </div>
           <p class="signup__status" data-signup-status role="status" aria-live="polite"></p>
         </form>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="footer__inner">
+        <p class="footer__big">Every artwork has a voice.</p>
         <div class="footer__cols">
           <div>
             <p class="label">Explore</p>
-            <a href="#listen">Listen Now</a>
+            <a href="#listen">Listen</a>
             <a href="#showcase">About</a>
-            <a href="#demo">Take the tour</a>
+            <a href="#walks">Start a walk</a>
           </div>
           <div>
             <p class="label">Accessibility</p>
