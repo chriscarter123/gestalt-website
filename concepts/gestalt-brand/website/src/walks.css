@@ -285,6 +285,21 @@ section[id],
   margin: 0;
 }
 
+/* ── Marketing film ──────────────────────────────────────────────────── */
+.film__frame {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+}
+.film__frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
 /* ── Made for everyone, and for groups: copy beside an illustration ──── */
 .duo__grid {
   display: grid;
