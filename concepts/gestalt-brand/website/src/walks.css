@@ -160,6 +160,16 @@ section[id],
   background: var(--surface-2);
   border-bottom: 1px solid var(--line);
   color: var(--muted);
+  overflow: hidden;
+}
+.walk-card__cover picture,
+.walk-card__cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.walk-card__cover img {
+  object-fit: cover;
 }
 .walk-card__body {
   display: flex;
@@ -290,6 +300,17 @@ section[id],
   width: 100%;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
+}
+/* Photos keep the 4:3 frame the illustrations used */
+picture.duo__art {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.duo__art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .duo__intro {
   margin: var(--s3) 0 var(--s5);
