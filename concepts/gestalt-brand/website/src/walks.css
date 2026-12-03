@@ -235,6 +235,27 @@ section[id],
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
 }
+/* A real app screen: the top of the phone screen on a cream panel,
+   running off the bottom edge */
+.steps__shot {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 9%;
+  overflow: hidden;
+  background: #f1eee4;
+}
+.steps__shot picture {
+  display: block;
+  width: 66%;
+}
+.steps__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 2px 6px rgba(17, 24, 39, 0.06), 0 12px 32px rgba(17, 24, 39, 0.1);
+}
 .steps__title {
   display: flex;
   gap: 0.5em;
