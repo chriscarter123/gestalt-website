@@ -23,10 +23,10 @@
       href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Outfit:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/main-_PnDzlQV.js"></script>
+    <script type="module" crossorigin src="./assets/main-CHigmvNO.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/signup-CP2hln2D.js">
     <link rel="modulepreload" crossorigin href="./assets/ScrollTrigger-BFFJ-wYM.js">
-    <link rel="stylesheet" crossorigin href="./assets/main-D8nUCk80.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-C6LezCmi.css">
     <link rel="stylesheet" crossorigin href="./assets/signup-Db2WhJQk.css">
   </head>
 
@@ -119,8 +119,6 @@
             <a class="glass-btn" href="#listen">Hear a sample</a>
           </div>
           <p class="hero__fragment reveal">No ticket. No download. No schedule.</p>
-          <!-- TODO: proof line -->
-          <p class="hero__proof reveal">TODO (Chris to supply)</p>
         </div>
 
         <!-- Decorative scroll-driven phone; these screens are presented with
@@ -150,19 +148,21 @@
         </div>
         <div class="walks__grid">
           <article class="glass walk-card reveal" aria-labelledby="walk-1">
-            <!-- TODO: cover image -->
-            <div class="walk-card__cover">TODO</div>
+            <div class="walk-card__cover">
+              <picture>
+                <source type="image/webp" srcset="./img/walk-center-city.webp 672w, ./img/walk-center-city@2x.webp 1344w" sizes="(max-width: 768px) 100vw, 640px" />
+                <img src="./img/walk-center-city.jpg" srcset="./img/walk-center-city.jpg 672w, ./img/walk-center-city@2x.jpg 1344w" sizes="(max-width: 768px) 100vw, 640px" width="672" height="376" loading="lazy" decoding="async" alt="A Center City block with a large mural of an abstract skyline, people pausing on the sidewalk to look up" />
+              </picture>
+            </div>
             <div class="walk-card__body">
               <h3 id="walk-1" class="walk-card__title">Center City</h3>
               <p class="walk-card__line">The art. The artist. The context.</p>
               <dl class="walk-card__facts">
-                <div><dt>Stops</dt><dd>TODO</dd></div>
-                <div><dt>Minutes</dt><dd>TODO</dd></div>
-                <div><dt>Distance</dt><dd>TODO</dd></div>
-                <div><dt>Start point</dt><dd>TODO</dd></div>
-                <div><dt>Step free route</dt><dd>TODO</dd></div>
+                <div><dt>Stops</dt><dd>10</dd></div>
+                <div><dt>Minutes</dt><dd>65</dd></div>
+                <div><dt>Distance</dt><dd>1.3 mi</dd></div>
+                <div><dt>Start point</dt><dd>13th and Ludlow Sts, at Finding Home</dd></div>
               </dl>
-              <!-- TODO: link straight to this walk; both open the tour for now -->
               <a class="glass-btn glass-btn--primary" href="https://mural.gestalt.gallery/nearby" target="_blank" rel="noopener" aria-describedby="walk-1">
                 Start this walk
                 <span class="btn-icon" aria-hidden="true">
@@ -174,19 +174,21 @@
             </div>
           </article>
           <article class="glass walk-card reveal" aria-labelledby="walk-2">
-            <!-- TODO: cover image -->
-            <div class="walk-card__cover">TODO</div>
+            <div class="walk-card__cover">
+              <picture>
+                <source type="image/webp" srcset="./img/walk-south-philly.webp 672w, ./img/walk-south-philly@2x.webp 1344w" sizes="(max-width: 768px) 100vw, 640px" />
+                <img src="./img/walk-south-philly.jpg" srcset="./img/walk-south-philly.jpg 672w, ./img/walk-south-philly@2x.jpg 1344w" sizes="(max-width: 768px) 100vw, 640px" width="672" height="376" loading="lazy" decoding="async" alt="A South Philly rowhome street with a floral mural on an end wall, a family walking past" />
+              </picture>
+            </div>
             <div class="walk-card__body">
               <h3 id="walk-2" class="walk-card__title">South Philly</h3>
               <p class="walk-card__line">The art. The artist. The context.</p>
               <dl class="walk-card__facts">
-                <div><dt>Stops</dt><dd>TODO</dd></div>
-                <div><dt>Minutes</dt><dd>TODO</dd></div>
-                <div><dt>Distance</dt><dd>TODO</dd></div>
-                <div><dt>Start point</dt><dd>TODO</dd></div>
-                <div><dt>Step free route</dt><dd>TODO</dd></div>
+                <div><dt>Stops</dt><dd>9</dd></div>
+                <div><dt>Minutes</dt><dd>50</dd></div>
+                <div><dt>Distance</dt><dd>0.8 mi</dd></div>
+                <div><dt>Start point</dt><dd>7th and Fitzwater Sts, at Eddie Lang</dd></div>
               </dl>
-              <!-- TODO: link straight to this walk; both open the tour for now -->
               <a class="glass-btn glass-btn--primary" href="https://mural.gestalt.gallery/nearby" target="_blank" rel="noopener" aria-describedby="walk-2">
                 Start this walk
                 <span class="btn-icon" aria-hidden="true">
@@ -198,6 +200,27 @@
             </div>
           </article>
         </div>
+      </section>
+
+      <!-- 2b · Marketing film -->
+      <section id="film" class="film" aria-labelledby="film-head">
+        <div class="section-head">
+          <h2 id="film-head" class="reveal">Take a stroll.</h2>
+          <p class="walks__intro reveal">One minute on how a walk works. Captions are built in.</p>
+        </div>
+        <figure class="film__frame reveal">
+          <video
+            controls
+            playsinline
+            preload="none"
+            width="1280"
+            height="720"
+            poster="./video/gestalt-walks-poster.webp"
+            aria-labelledby="film-head"
+          >
+            <source src="./video/gestalt-walks.mp4" type="video/mp4" />
+          </video>
+        </figure>
       </section>
 
       <!-- 3 · How it works -->
@@ -319,9 +342,10 @@
             <h3 class="feature__title reveal">Language</h3>
             <p class="duo__text reveal">Hear each stop in either of two languages. The same wall, the same artist, the same story, so the city's walls speak to more of the city.</p>
           </div>
-          <svg class="duo__art reveal" viewBox="0 0 520 390" aria-hidden="true" focusable="false">
-<rect x="0" y="0" width="520" height="390" rx="0" fill="#f1e7d0"/><rect x="250" y="0" width="270" height="312" rx="0" fill="#244c86"/><path d="M250 0H372Q362 88 250 108Z" fill="#b04a2f"/><path d="M250 312V236Q390 166 520 230V312Z" fill="#0c7a3e"/><path d="M250 312V278Q390 218 520 274V312Z" fill="#14b860"/><rect x="0" y="312" width="520" height="78" rx="0" fill="#f4f5f6"/><path d="M0 312H520" stroke="#111827" stroke-opacity=".16" stroke-width="2"/><path d="M124 252L104 352M128 252L158 352" stroke="#111827" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M142 188L182 246" stroke="#b04a2f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M182 246L232 352" stroke="#111827" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M182 246L232 352" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="98" y="158" width="56" height="110" rx="24" fill="#b04a2f"/><circle cx="128" cy="126" r="25" fill="#111827"/><path d="M101 124a27 28 0 0 1 54 0" stroke="#0c7a3e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="120" y="114" width="15" height="28" rx="7" fill="#0c7a3e"/><path d="M170 114q11 14 0 28" stroke="#0c7a3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M188 105q15 23 0 46" stroke="#0c7a3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M206 96q19 32 0 64" stroke="#0c7a3e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="290" y="52" width="130" height="92" rx="18" fill="#ffffff"/><path d="M326 140l-16 26 34-26Z" fill="#ffffff"/><path d="M312 78H374" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M312 98H355" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M312 118H365" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="366" y="164" width="124" height="92" rx="18" fill="#c9992f"/><path d="M404 252l-16 26 34-26Z" fill="#c9992f"/><path d="M388 190H446" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M388 210H428" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M388 230H438" stroke="#111827" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          </svg>
+          <picture class="duo__art reveal">
+            <source type="image/webp" srcset="./img/accessibility.webp" />
+            <img src="./img/accessibility.jpg" width="1024" height="688" loading="lazy" decoding="async" alt="A blind man with a white cane and earbuds smiles as he listens beside a colorful mural, a friend at his side" />
+          </picture>
         </div>
       </section>
 
@@ -336,9 +360,10 @@
             <h3 class="feature__title reveal">Free for the whole group</h3>
             <p class="duo__text reveal">No tickets to split and no minimum to meet. Make an afternoon of it, or take in one wall on the way to dinner.</p>
           </div>
-          <svg class="duo__art reveal" viewBox="0 0 520 390" aria-hidden="true" focusable="false">
-<rect x="0" y="0" width="520" height="390" rx="0" fill="#f4f5f6"/><circle cx="452" cy="62" r="30" fill="#c9992f"/><rect x="0" y="120" width="120" height="192" rx="0" fill="#b04a2f"/><rect x="-4" y="112" width="128" height="12" rx="0" fill="#111827"/><rect x="18" y="146" width="30" height="40" rx="0" fill="#f1e7d0"/><rect x="18" y="206" width="30" height="40" rx="0" fill="#f1e7d0"/><rect x="72" y="146" width="30" height="40" rx="0" fill="#f1e7d0"/><rect x="72" y="206" width="30" height="40" rx="0" fill="#f1e7d0"/><rect x="120" y="46" width="190" height="266" rx="0" fill="#244c86"/><rect x="115" y="36" width="200" height="14" rx="0" fill="#111827"/><path d="M120 46H200Q190 130 120 146Z" fill="#c9992f"/><circle cx="244" cy="132" r="38" fill="#f1e7d0"/><path d="M120 312V232Q215 170 310 236V312Z" fill="#b04a2f"/><rect x="310" y="132" width="210" height="180" rx="0" fill="#0c7a3e"/><rect x="306" y="122" width="218" height="14" rx="0" fill="#111827"/><path d="M310 312Q330 200 424 196Q508 192 520 136V312Z" fill="#14b860"/><circle cx="372" cy="180" r="24" fill="#f1e7d0"/><rect x="0" y="312" width="520" height="78" rx="0" fill="#f1e7d0"/><path d="M0 312H520" stroke="#111827" stroke-opacity=".16" stroke-width="2"/><g transform="translate(98 356) scale(0.98)"><path d="M-9-74V0M9-74V0" stroke="#111827" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-17-126L-32-76M17-126L32-76" stroke="#c9992f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="-26" y="-150" width="52" height="90" rx="22" fill="#c9992f"/><circle cy="-172" r="18" fill="#111827"/></g><g transform="translate(188 364) scale(1.06)"><path d="M-9-74V0M9-74V0" stroke="#111827" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-17-126L-32-76M17-126L32-76" stroke="#f1e7d0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="-26" y="-150" width="52" height="90" rx="22" fill="#f1e7d0"/><circle cy="-172" r="18" fill="#111827"/></g><g transform="translate(274 358) scale(0.94)"><path d="M-9-74V0M9-74V0" stroke="#111827" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-17-126L-32-76M17-126L32-76" stroke="#244c86" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="-26" y="-150" width="52" height="90" rx="22" fill="#244c86"/><circle cy="-172" r="18" fill="#111827"/></g><g transform="translate(438 360) scale(0.8)"><path d="M-9-74V0M9-74V0" stroke="#111827" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-17-126L-32-76M17-126L32-76" stroke="#b04a2f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="-26" y="-150" width="52" height="90" rx="22" fill="#b04a2f"/><circle cy="-172" r="18" fill="#111827"/></g><rect x="333" y="252" width="54" height="62" rx="10" fill="#111827"/><circle cx="360" cy="214" r="18" fill="#111827"/><rect x="336" y="232" width="48" height="50" rx="20" fill="#ffffff"/><rect x="332" y="270" width="56" height="48" rx="8" fill="#111827"/><rect x="322" y="276" width="9" height="86" rx="4" fill="#111827"/><rect x="389" y="276" width="9" height="86" rx="4" fill="#111827"/><path d="M334 250L327 284M386 250L393 284" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          </svg>
+          <picture class="duo__art reveal">
+            <source type="image/webp" srcset="./img/group.webp" />
+            <img src="./img/group.jpg" width="1024" height="688" loading="lazy" decoding="async" alt="A group of friends laughing and sharing earbuds as they walk past a mural on a Philadelphia brick sidewalk" />
+          </picture>
         </div>
       </section>
 
