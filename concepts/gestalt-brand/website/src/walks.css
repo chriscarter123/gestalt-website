@@ -214,6 +214,45 @@ section[id],
   }
 }
 
+/* Coming next: a second city, shown before its walks are live */
+.walks__next {
+  margin-top: var(--s6);
+  padding-top: var(--s5);
+  border-top: 1px solid var(--line);
+}
+.walks__next-title {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.1;
+}
+.walks__next .walks__intro {
+  margin-bottom: var(--s4);
+  max-width: 40em;
+}
+.walk-card--soon .walk-card__facts {
+  margin-bottom: 0;
+}
+.walk-card--soon .walk-card__title {
+  margin: 0;
+}
+.walk-card__badge {
+  margin: 0 0 var(--s3);
+  padding: 4px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.walks__next-note {
+  margin: var(--s4) 0 0;
+  color: var(--muted);
+}
+.walks__next-note a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ── How it works ────────────────────────────────────────────────────── */
 .steps {
   display: grid;
